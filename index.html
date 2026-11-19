@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install RyeFlix Video</title>
+<style>
+  :root { --navy:#0b1a3c; --blue:#1746b0; --yellow:#ffd21f; --ink:#e9eefb; --dim:#a9b8dc; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--navy); color:var(--ink); font:18px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 16px 64px; }
+  .ticket { display:inline-block; background:var(--yellow); color:var(--navy); font-weight:900; letter-spacing:.04em; padding:10px 22px; border-radius:6px; transform:rotate(-2deg); font-size:30px; }
+  .ticket small { display:block; font-size:12px; letter-spacing:.5em; text-align:center; }
+  h1 { font-size:30px; margin:26px 0 6px; }
+  h2 { font-size:22px; margin:36px 0 8px; color:var(--yellow); }
+  p { margin:10px 0; } .dim { color:var(--dim); }
+  ol { padding-left:0; list-style:none; counter-reset:n; }
+  ol li { counter-increment:n; position:relative; background:rgba(255,255,255,.06); border-radius:12px; padding:14px 16px 14px 60px; margin:10px 0; }
+  ol li::before { content:counter(n); position:absolute; left:14px; top:14px; width:32px; height:32px; border-radius:50%; background:var(--yellow); color:var(--navy); font-weight:800; text-align:center; line-height:32px; }
+  code, .addr { font-family: ui-monospace, Menlo, Consolas, monospace; background:#06102a; border:1px solid #2b4a9a; border-radius:8px; padding:2px 8px; color:#fff; word-break:break-all; }
+  .addr { display:block; padding:12px 14px; margin:8px 0; font-size:19px; }
+  a.btn { display:inline-block; background:var(--yellow); color:var(--navy); font-weight:800; text-decoration:none; padding:14px 22px; border-radius:10px; margin:8px 0; }
+  a { color:#9cc0ff; }
+</style>
+</head>
+<body>
+<main>
+  <div class="ticket">RYEFLIX<small>VIDEO</small></div>
+  <h1>Install RyeFlix Video on your TV box</h1>
+  <p class="dim">For Android TV and Google TV boxes: Nvidia Shield, onn, Chromecast with Google TV, Sony and TCL TVs. It does not work on Roku, Apple TV or Fire TV.</p>
+  <p>You need a Plex account that has an invite to the library. The install takes about 5 minutes, one time. After that, RyeFlix updates itself.</p>
+
+  <h2>On your TV</h2>
+  <ol>
+    <li>Open the <b>Google Play Store</b> on the TV. Search for <b>Downloader</b> (by AFTVnews, orange icon) and install it.</li>
+    <li>Open <b>Downloader</b>. Select <b>Allow</b> if it asks for access to files.</li>
+    <li>In the address box, type this address, then select <b>Go</b>:
+      <span class="addr">s3pp3ku.github.io/ryeflix-app/go</span></li>
+    <li>The file downloads (about 80 MB). Select <b>Install</b>.</li>
+    <li>The first time, the TV says that it does not permit apps from this source. Select <b>Settings</b>, turn on <b>Downloader</b>, then press Back and select <b>Install</b> again.</li>
+    <li>Select <b>Done</b>. Downloader then asks about the file: select <b>Delete</b>, it is not needed now.</li>
+  </ol>
+
+  <h2>The first start</h2>
+  <ol>
+    <li>Open <b>RyeFlix Video</b> from your apps. The TV shows a code of 4 letters.</li>
+    <li>On your phone or computer, go to <b>plex.tv/link</b>, sign in to Plex, and type the code.</li>
+    <li>The store opens. Press <b>OK</b> at the door to walk in. <b>TV Rye</b> is a second app tile: live channels from the same library.</li>
+  </ol>
+
+  <h2>Updates</h2>
+  <p>When a new version is ready, RyeFlix asks you: select <b>Update now</b>, then <b>Update</b>. The first time, the TV can ask you to permit RyeFlix to install apps: turn it on, the same as you did for Downloader.</p>
+
+  <h2>On a phone or computer?</h2>
+  <p>This page is for the TV. You can also get the file here and move it to the TV yourself:</p>
+  <a class="btn" href="https://github.com/s3pp3ku/ryeflix-app/releases/latest/download/ryeflix.apk">Download ryeflix.apk</a>
+  <p class="dim"><a href="https://s3pp3ku.github.io/ryeflix-privacy/">Privacy policy</a> · RyeFlix Video is an independent app. It is not affiliated with Plex.</p>
+</main>
+</body>
+</html>
