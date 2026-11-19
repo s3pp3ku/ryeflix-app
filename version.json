@@ -1,6 +1,6 @@
 {
- "code": 106,
- "name": "1.0.106",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v106/ryeflix.apk",
- "notes": "The first shared version: the video store, TV Rye and updates by itself."
+ "code": 108,
+ "name": "1.0.108",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v108/ryeflix.apk",
+ "notes": "Clearer messages during an update."
 }
