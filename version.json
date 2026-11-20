@@ -1,6 +1,6 @@
 {
- "code": 108,
- "name": "1.0.108",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v108/ryeflix.apk",
- "notes": "Clearer messages during an update."
+ "code": 110,
+ "name": "1.0.110",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v110/ryeflix.apk",
+ "notes": "The store window shows the big new releases. A film that its audience did not like stays out."
 }
