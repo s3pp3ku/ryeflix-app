@@ -1,6 +1,6 @@
 {
- "code": 115,
- "name": "1.0.115",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v115/ryeflix.apk",
- "notes": "TV Rye is now TV RYED, with a new logo. Because You Watched uses only a film that you watched to the end."
+ "code": 124,
+ "name": "1.0.124",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v124/ryeflix.apk",
+ "notes": "TV Ryed no longer stops after 25 minutes on one channel, and a channel that stops tunes itself in again. The store has name boards over the wall units and a Coming Soon display by the counter."
 }
