@@ -1,6 +1,6 @@
 {
- "code": 128,
- "name": "1.0.128",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v128/ryeflix.apk",
- "notes": "The guide now shows the correct time when movies return on East channels."
+ "code": 129,
+ "name": "1.0.129",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v129/ryeflix.apk",
+ "notes": "The intermission between two films now has music. Subtitles are off at the start; the SUBTITLES button turns them on."
 }
