@@ -1,6 +1,6 @@
 {
- "code": 130,
- "name": "1.0.130",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v130/ryeflix.apk",
- "notes": "TV Ryed: the subtitle and gear buttons now work, so you can turn on subtitles and change the audio track. New: a quick store style for older boxes, in the store menu under Store style."
+ "code": 131,
+ "name": "1.0.131",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v131/ryeflix.apk",
+ "notes": "TV Ryed: Back now shows the guide with your channel still playing in the small box. Up and Down show the controls and the subtitle button; they no longer change the channel."
 }
