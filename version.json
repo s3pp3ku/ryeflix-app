@@ -1,6 +1,6 @@
 {
- "code": 129,
- "name": "1.0.129",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v129/ryeflix.apk",
- "notes": "The intermission between two films now has music. Subtitles are off at the start; the SUBTITLES button turns them on."
+ "code": 130,
+ "name": "1.0.130",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v130/ryeflix.apk",
+ "notes": "TV Ryed: the subtitle and gear buttons now work, so you can turn on subtitles and change the audio track. New: a quick store style for older boxes, in the store menu under Store style."
 }
