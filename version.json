@@ -1,6 +1,6 @@
 {
- "code": 131,
- "name": "1.0.131",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v131/ryeflix.apk",
- "notes": "TV Ryed: Back now shows the guide with your channel still playing in the small box. Up and Down show the controls and the subtitle button; they no longer change the channel."
+ "code": 132,
+ "name": "1.0.132",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v132/ryeflix.apk",
+ "notes": "TV Ryed: a small fix for the intermission screen."
 }
