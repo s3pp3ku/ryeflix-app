@@ -1,6 +1,6 @@
 {
- "code": 132,
- "name": "1.0.132",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v132/ryeflix.apk",
- "notes": "TV Ryed: a small fix for the intermission screen."
+ "code": 135,
+ "name": "1.0.135",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v135/ryeflix.apk",
+ "notes": "TV Ryed: after you surf the guide, BACK takes you back to the channel you were watching."
 }
