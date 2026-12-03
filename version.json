@@ -1,6 +1,6 @@
 {
- "code": 145,
- "name": "1.0.145",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v145/ryeflix.apk",
- "notes": "Pop AI now works for everyone (zero keys in the app), plus TV Ryed Plex recovery, DST-safe schedule, and remote polish."
+ "code": 148,
+ "name": "1.0.148",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v148/ryeflix.apk",
+ "notes": "Smoother Video Store performance on 2 GB TV boxes."
 }
