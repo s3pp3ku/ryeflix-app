@@ -1,6 +1,6 @@
 {
- "code": 135,
- "name": "1.0.135",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v135/ryeflix.apk",
- "notes": "TV Ryed: after you surf the guide, BACK takes you back to the channel you were watching."
+ "code": 142,
+ "name": "1.0.142",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v142/ryeflix.apk",
+ "notes": "Smaller, faster app; TV Ryed subtitle, volume, and 5 am restock fixes; Fire TV install guide."
 }
