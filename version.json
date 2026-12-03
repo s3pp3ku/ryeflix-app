@@ -1,6 +1,6 @@
 {
- "code": 142,
- "name": "1.0.142",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v142/ryeflix.apk",
- "notes": "Smaller, faster app; TV Ryed subtitle, volume, and 5 am restock fixes; Fire TV install guide."
+ "code": 145,
+ "name": "1.0.145",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v145/ryeflix.apk",
+ "notes": "Pop AI now works for everyone (zero keys in the app), plus TV Ryed Plex recovery, DST-safe schedule, and remote polish."
 }
