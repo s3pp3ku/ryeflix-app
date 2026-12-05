@@ -1,6 +1,6 @@
 {
- "code": 162,
- "name": "1.0.162",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v162/ryeflix.apk",
- "notes": "Ryekelodeon: renamed kids TV tile with custom orange splat logo, TV banner, and app icon."
+ "code": 164,
+ "name": "1.0.164",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v164/ryeflix.apk",
+ "notes": "Channel Manager v2: separate Regular rotation vs 24/7 channel picks for TV Ryed and Ryekelodeon."
 }
