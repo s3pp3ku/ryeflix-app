@@ -1,6 +1,6 @@
 {
- "code": 168,
- "name": "1.0.168",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v168/ryeflix.apk",
- "notes": "Phase 2 beta: OpenGL ES 3D Video Store toggle in Store Menu (smooth 60fps 3D even on Fire TV)."
+ "code": 171,
+ "name": "1.0.171",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v171/ryeflix.apk",
+ "notes": "Ryekelodeon logo fixes everywhere, SNL + SNL UK combined, Star Wars TV category & 24/7, Marvel Movies Marathon, and Settings in Store Directory."
 }
