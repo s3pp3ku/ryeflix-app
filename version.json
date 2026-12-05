@@ -1,6 +1,6 @@
 {
- "code": 166,
- "name": "1.0.166",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v166/ryeflix.apk",
- "notes": "Auto-English subtitles for untagged foreign films (Das Boot, Wings of Desire), cleaner subtitle labels, and smoother TV Ryed guide/intermissions."
+ "code": 168,
+ "name": "1.0.168",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v168/ryeflix.apk",
+ "notes": "Phase 2 beta: OpenGL ES 3D Video Store toggle in Store Menu (smooth 60fps 3D even on Fire TV)."
 }
