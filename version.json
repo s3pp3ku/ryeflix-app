@@ -1,6 +1,6 @@
 {
- "code": 157,
- "name": "1.0.157",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v157/ryeflix.apk",
- "notes": "TV Ryed: press Left at Now (or Menu) from any channel to jump straight to the genre bar."
+ "code": 159,
+ "name": "1.0.159",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v159/ryeflix.apk",
+ "notes": "New TV Ryed Kids tile, kids channels removed from main TV Ryed, and live Channel Manager sync."
 }
