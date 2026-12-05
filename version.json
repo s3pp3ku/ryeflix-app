@@ -1,6 +1,6 @@
 {
- "code": 164,
- "name": "1.0.164",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v164/ryeflix.apk",
- "notes": "Channel Manager v2: separate Regular rotation vs 24/7 channel picks for TV Ryed and Ryekelodeon."
+ "code": 166,
+ "name": "1.0.166",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v166/ryeflix.apk",
+ "notes": "Auto-English subtitles for untagged foreign films (Das Boot, Wings of Desire), cleaner subtitle labels, and smoother TV Ryed guide/intermissions."
 }
