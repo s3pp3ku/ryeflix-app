@@ -1,6 +1,6 @@
 {
- "code": 155,
- "name": "1.0.155",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v155/ryeflix.apk",
- "notes": "TV Ryed: new top genre/category bar, 24/7 single-show channels (701+), and 12 new movie & franchise channels."
+ "code": 157,
+ "name": "1.0.157",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v157/ryeflix.apk",
+ "notes": "TV Ryed: press Left at Now (or Menu) from any channel to jump straight to the genre bar."
 }
