@@ -1,6 +1,6 @@
 {
- "code": 159,
- "name": "1.0.159",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v159/ryeflix.apk",
- "notes": "New TV Ryed Kids tile, kids channels removed from main TV Ryed, and live Channel Manager sync."
+ "code": 162,
+ "name": "1.0.162",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v162/ryeflix.apk",
+ "notes": "Ryekelodeon: renamed kids TV tile with custom orange splat logo, TV banner, and app icon."
 }
