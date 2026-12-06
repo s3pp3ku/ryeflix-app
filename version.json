@@ -1,6 +1,6 @@
 {
- "code": 175,
- "name": "1.0.175",
- "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v175/ryeflix.apk",
- "notes": "TV Ryed reads the film list once a week (Monday 5 am), not each night"
+ "code": 178,
+ "name": "1.0.178",
+ "apk": "https://github.com/s3pp3ku/ryeflix-app/releases/download/v178/ryeflix.apk",
+ "notes": "Shield and Fire TV now update themselves from the home server."
 }
